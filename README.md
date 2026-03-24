@@ -3,13 +3,9 @@ Martes 24 de marzo
 # 🧩 1. ¿Qué es una dirección IP?
  
 | Concepto | Definición simple | Nivel técnico breve | Ejemplo |
-
 |----------|------------------|---------------------|---------|
-
 | **IP** | Es la dirección de un dispositivo en internet | Identifica y permite enviar datos entre equipos | `192.168.1.10` |
-
 | **IPv4** | Versión antigua y más común de IP | Usa números separados por puntos (32 bits) | `8.8.8.8` |
-
 | **IPv6** | Versión nueva con muchas más direcciones | Usa números y letras (128 bits) | `2001:0db8::1` |
  
 ---
@@ -33,19 +29,13 @@ Martes 24 de marzo
 ---
  
 ## 🔹 Tabla
- 
+
 | Tipo | ¿Qué es? | ¿Cuándo se usa? | Ejemplo real |
-
 |------|----------|-----------------|--------------|
-
 | **Pública** | IP visible en internet | Para que otros accedan a tu servidor | IP de tu router |
-
 | **Privada** | IP dentro de tu red | Comunicación entre dispositivos internos | `192.168.1.5` |
-
 | **Estática** | IP fija que no cambia | Servidores, APIs, producción | Servidor web |
-
 | **Dinámica** | IP que cambia sola | Usuarios comunes en casa | WiFi del hogar |
-
  
 🔹 ¿Qué IP usa tu backend?
 
